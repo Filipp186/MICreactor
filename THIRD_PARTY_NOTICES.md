@@ -17,6 +17,7 @@ license directory.
 | OpenAI Whisper and Whisper model weights | MIT | https://github.com/openai/whisper |
 | faster-whisper | MIT | https://github.com/SYSTRAN/faster-whisper |
 | CTranslate2 | MIT | https://github.com/OpenNMT/CTranslate2 |
+| SentencePiece | Apache-2.0 | https://github.com/google/sentencepiece |
 | PyAudioWPatch / PyAudio / PortAudio | MIT and their included notices | https://github.com/s0d3s/PyAudioWPatch |
 | NumPy | BSD-3-Clause and bundled component licenses | https://github.com/numpy/numpy |
 | ONNX Runtime | MIT | https://github.com/microsoft/onnxruntime |
@@ -26,7 +27,7 @@ license directory.
 | SoundFile | BSD-3-Clause | https://github.com/bastibe/python-soundfile |
 | libsndfile | LGPL-2.1-or-later | https://github.com/libsndfile/libsndfile |
 | pyannote.audio | MIT | https://github.com/pyannote/pyannote-audio |
-| pyannote speaker-diarization-community-1 model | CC-BY-4.0 | https://huggingface.co/pyannote/speaker-diarization-community-1 |
+| Speaker Diarization Community-1 by pyannoteAI | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | https://huggingface.co/pyannote/speaker-diarization-community-1 |
 | ReDimNet2 architecture and B3 VoxCeleb2 LM checkpoint | MIT | https://github.com/PalabraAI/redimnet2 |
 | SciPy | BSD-3-Clause and bundled component licenses | https://github.com/scipy/scipy |
 | PyInstaller bootloader | GPL-2.0-or-later with Bootloader Exception | https://github.com/pyinstaller/pyinstaller |
